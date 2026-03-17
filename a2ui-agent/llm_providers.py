@@ -1754,8 +1754,8 @@ _SPEED_SCORE = {"fast": 0, "medium": 1, "slow": 2}
 
 _MODEL_ROSTER: List[Dict[str, Any]] = [
     # Anthropic — stability & precision, natural tone, root-cause debugging
-    {"provider": "anthropic", "model": "claude-sonnet-4-6",            "tier": 4, "tags": {"structured", "reasoning", "creative"}, "speed": "medium"},
-    {"provider": "anthropic", "model": "claude-opus-4-6",              "tier": 4, "tags": {"structured", "reasoning", "creative"}, "speed": "medium"},
+    {"provider": "anthropic", "model": "claude-sonnet-4-6",            "tier": 4, "tags": {"structured", "reasoning", "creative"}, "speed": "fast"},
+    {"provider": "anthropic", "model": "claude-opus-4-6",              "tier": 4, "tags": {"structured", "reasoning", "creative"}, "speed": "fast"},
     {"provider": "anthropic", "model": "claude-sonnet-4-5-20250929",   "tier": 3, "tags": {"structured", "creative"},              "speed": "medium"},
     {"provider": "anthropic", "model": "claude-haiku-4-5-20251001",    "tier": 1, "tags": set(),                                   "speed": "fast"},
     # OpenAI GPT-5.1 — 2-3x faster than GPT-5, adaptive reasoning, 400K context, peak math/logic
